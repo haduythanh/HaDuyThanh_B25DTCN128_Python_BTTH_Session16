@@ -1,6 +1,6 @@
 blood_inventory = [
     "BL001-Nguyen Van A-O+-250-31/12/2026",
-    "BL002-Tran Thi B-A--350-15/11/2026",  # Hãy chắc chắn ở đây là: chữ A, dấu trừ (nhóm máu), dấu trừ (phân cách), rồi đến 350
+    "BL002-Tran Thi B-A--350-15/11/2026",
     "BL003-Le Van C-AB+-250-20/10/2026"
 ]
 
